@@ -1,0 +1,14 @@
+resume_text,level,profession
+"Python developer with internship experience, basic FastAPI APIs, SQL queries, pandas notebooks and Docker basics. Built pet projects and wrote simple unit tests.",Junior,Backend Developer
+"Junior data analyst with SQL, Excel, pandas, dashboards and basic statistics. Prepared reports for product metrics and cleaned CSV datasets.",Junior,Data Analyst
+"Frontend trainee using HTML CSS JavaScript React basics and Git. Created portfolio pages and simple REST integrations.",Junior,Frontend Developer
+"Machine learning intern familiar with Python, numpy, pandas, scikit-learn classification, regression and model evaluation on educational datasets.",Junior,Machine Learning Engineer
+"Backend engineer with 3 years of Python FastAPI PostgreSQL Docker Redis and CI/CD. Designed REST services, improved test coverage and production monitoring.",Middle,Backend Developer
+"Data analyst with strong SQL, pandas, Tableau, A/B testing and business metrics experience. Automated ETL reports and presented insights to stakeholders.",Middle,Data Analyst
+"Full stack developer with React TypeScript Python FastAPI Docker and PostgreSQL. Delivered customer dashboards, authentication and API integrations.",Middle,Full Stack Developer
+"ML engineer with production scikit-learn pipelines, feature engineering, model monitoring, pandas and Docker deployment experience.",Middle,Machine Learning Engineer
+"Senior Python architect leading backend platform design with FastAPI, PostgreSQL, Kubernetes, observability, mentoring and technical roadmap ownership.",Senior,Backend Developer
+"Senior machine learning engineer responsible for MLOps, NLP systems, model governance, architecture reviews, mentoring and high-scale inference services.",Senior,Machine Learning Engineer
+"Senior engineering manager with hiring, mentoring, architecture, roadmap planning, stakeholder communication and cross-functional delivery experience.",Senior,Engineering Manager
+"Senior data lead with SQL, Spark, Airflow, statistics, Tableau, experimentation strategy, stakeholder management and analytics platform ownership.",Senior,Data Specialist
+
